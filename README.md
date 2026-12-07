@@ -28,11 +28,10 @@ Improve test maintainability, efficiency, and reliability.
 | uv | Dependency management | Current |
 
 ## Project structure
-``
+```
 API_Test_Framework/
 │
 ├─ tests/
 ├─ .gitignore
 └─ README.md
-
-``
+```

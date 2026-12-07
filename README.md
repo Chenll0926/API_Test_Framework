@@ -33,5 +33,8 @@ API_Test_Framework/
 │
 ├─ tests/
 ├─ .gitignore
-└─ README.md
+├─ .python-version
+├─ pyproject.toml
+├─ README.md
+└─ uv.lock
 ```

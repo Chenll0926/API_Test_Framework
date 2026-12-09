@@ -30,8 +30,8 @@ Improve test maintainability, efficiency, and reliability.
 ## Project structure
 ```
 API_Test_Framework/
-│
 ├─ tests/
+│  └─ user_test.py
 ├─ .gitignore
 ├─ .python-version
 ├─ pyproject.toml
